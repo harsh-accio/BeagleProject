@@ -1,0 +1,13 @@
+.top-section {
+    border: 1px solid black; /* visible boundary */
+    padding: 20px;            /* space inside the border */
+    margin-bottom: 20px;      /* spacing between sections */
+}
+a {
+    color: black;
+   /* optional, removes underline */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
